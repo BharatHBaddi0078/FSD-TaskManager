@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="container card">
+      <h1>Task Manager</h1>
+      <form id="task-form" class="task-form" autocomplete="off">
+        <input id="title" placeholder="Task title" required />
+        <select id="priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+        <input id="due" type="date" />
+        <input id="desc" placeholder="Description (optional)" />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="toolbar">
+        <label>Filter:</label>
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="clear-completed">Clear Completed</button>
+      </div>
+      <div class="counts" id="counts"></div>
+      <ul id="list" class="list"></ul>
+      <div class="empty" id="empty" style="display:none">No tasks yet. Add one above.</div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
